@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100d19">
+  <title>Alone People 18+</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #100d19;
+      color: #f5efff;
+      font-family: Arial, sans-serif;
+    }
+    header {
+      padding: 25px 20px;
+      text-align: center;
+      border-bottom: 1px solid #30253f;
+    }
+    .logo {
+      color: #c9a7ff;
+      font-size: 25px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    .hero {
+      margin: 24px 16px;
+      padding: 35px 22px;
+      border: 1px solid #49365f;
+      border-radius: 22px;
+      background: linear-gradient(140deg, #302044, #171322);
+    }
+    h1 { font-size: 29px; line-height: 1.2; }
+    p { color: #c5b9d4; line-height: 1.6; }
+    .section { padding: 5px 20px 30px; }
+    .character {
+      margin-top: 14px;
+      padding: 20px;
+      border-radius: 16px;
+      background: #211a2d;
+      border: 1px solid #392c49;
+    }
+    .character h3 { margin: 0 0 8px; }
+    .tag { color: #c9a7ff; font-size: 13px; }
+    button {
+      margin-top: 15px;
+      padding: 12px 20px;
+      border: 0;
+      border-radius: 12px;
+      background: #b995ed;
+      color: #170f22;
+      font-weight: bold;
+    }
+    footer {
+      padding: 20px;
+      text-align: center;
+      color: #887b98;
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">✦ ALONE PEOPLE</div>
+    <div class="tag">YOUR STORY · YOUR WORLD · YOUR RULES</div>
+  </header>
+
+  <section class="hero">
+    <div class="tag">18+ · AI INTERACTIVE STORIES</div>
+    <h1>Твоя история начинается здесь</h1>
+    <p>Выбирай персонажей, открывай новые миры и создавай собственные бесконечные истории. Ты — главный герой.</p>
+    <button onclick="document.getElementById('characters').scrollIntoView({behavior:'smooth'})">
+      Открыть истории
+    </button>
+  </section>
+
+  <section class="section" id="characters">
+    <h2>Популярные персонажи</h2>
+
+    <div class="character">
+      <h3>Алиса</h3>
+      <div class="tag">Аниме · Романтика</div>
+      <p>Загадочная девушка, знакомство с которой может изменить ход твоей истории.</p>
+    </div>
+
+    <div class="character">
+      <h3>Мия</h3>
+      <div class="tag">Аниме · Приключения</div>
+      <p>Смелая путешественница, которая хранит немало секретов.</p>
+    </div>
+
+    <div class="character">
+      <h3>Софи</h3>
+      <div class="tag">Аниме · Драма</div>
+      <p>Новая встреча, неожиданные события и история без заранее заданного финала.</p>
+    </div>
+  </section>
+
+  <footer>ALONE PEOPLE 18+ · ТВОЯ ИСТОРИЯ. ТВОИ ПРАВИЛА.</footer>
+</body>
+</html>
